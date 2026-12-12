@@ -73,6 +73,20 @@ Tata bahasa dinilai hanya sejauh memengaruhi keterpahaman. Jawaban berbantuan AI
 
 Minggu 15 terpisah dari UAS. Bukti yang sama dapat ditautkan ke beberapa sub-CPMK hanya jika memperlihatkan unsur berbeda yang relevan; jangan menggandakan bobot hanya karena banyak label.
 
+### 4.1 Perhitungan dari rekap satu skor per tugas mingguan
+
+Rekap `assessments/bahan/nilai-sementara.md` memuat satu skor akhir 1–4 untuk setiap tugas, bukan empat skor kriteria atau skor setiap sub-CPMK. Untuk menghitung nilai CPMK dari rekap ini, gunakan rata-rata setara antar-tugas yang jelas relevan pada **tingkat CPMK**. Setiap tugas dihitung sekali dalam satu CPMK. Jangan mengarang skor kriteria atau menyalin skor tugas menjadi klaim penguasaan setiap sub-CPMK.
+
+- **CPMK 1:** A02, A03, A04.
+- **CPMK 3:** A04, A05, A06, A07, A09, A10, A11, A12, A13.
+- **A04** mendukung kedua CPMK karena penugasan mencakup bahasa sahabat serta audiens profesional dan publik. Skor yang tersedia dipakai sebagai skor tugas lintas-konteks pada tingkat CPMK, bukan skor terpisah 1.3, 3.1, atau 3.3. Hasil kedua CPMK tidak dijumlahkan menjadi nilai semester.
+- **A01, A14, A15** dipertahankan dalam data sumber, tetapi belum dimasukkan ke kedua perhitungan karena pemetaan dalam rubrik bergantung pada domain/konteks yang benar-benar dianalisis. Satu skor agregat pada tabel belum mengonfirmasi konteks individual itu. A11 dipakai pada CPMK 3 tanpa menganggap konteks komunitas 3.2 telah terkonfirmasi.
+- **A08/UTS** tidak termasuk perhitungan mingguan ini.
+
+Tugas yang belum bernilai tetap **BT**. Rata-rata hanya memakai skor numerik yang tersedia; apabila seluruh tugas terkait BT, hasil CPMK tetap BT. Nilai /100 = rata-rata /4 × 100. Selalu laporkan jumlah tugas terukur dibandingkan jumlah tugas yang dipetakan. Nilai dari satu atau sebagian tugas tidak menyatakan seluruh konteks atau sub-CPMK telah dikuasai.
+
+Metode ini adalah agregasi skor tugas berdasarkan pemetaan topik, bukan rekonstruksi agregasi tiga sub-CPMK berbobot sama pada bagian 7.2. Agregasi bagian 7.2 digunakan ketika skor per-sub-CPMK yang terpisah tersedia. Skor mingguan yang diberikan dosen dipertahankan dan tidak dinilai ulang dari artefaknya dalam perhitungan ini.
+
 ## 5. Rubrik UTS: demonstrasi
 
 Enam dimensi berbobot sama, sesuai struktur paket aktif. Deskriptor berikut adalah usulan operasional untuk moderasi dosen.
@@ -135,6 +149,24 @@ Gaya ekspresif bukan standar kompetensi. Akomodasi aksesibilitas diperbolehkan d
 Slide/PDF membuktikan persiapan, bukan pelaksanaan berbicara. Gunakan observasi dosen, rekaman, atau bukti pelaksanaan lain yang dapat diverifikasi. Nilai tim tidak otomatis menjadi nilai semua anggota. Sub-CPMK 4.2/4.3 yang tidak terukur dapat dikompensasi dalam CPMK 4, dengan batas cakupan tetap dilaporkan.
 
 Rubrik ini berfokus pada CPMK komunikasi. Bobot administratif proyek individual/tim serta kriteria kualitas ilmiah/teknis tetap memerlukan penetapan dosen; jangan otomatis mengganti usulan rubrik proyek yang ada.
+
+### 6.1 Ketetapan khusus artefak tematik dan learning path: penilaian tertulis
+
+Sesuai ketetapan dosen pada 11 Desember 2026, penilaian kontribusi individual pada artefak tematik dan learning path menggunakan lima kriteria yang dapat dibuktikan secara tertulis. Penyampaian lisan/nonverbal dikecualikan dari perhitungan. Bobot lima kriteria tersisa dinormalisasi dari total 80% menjadi 100%.
+
+| Kriteria tertulis | Bobot baru |
+|---|---:|
+| Kesesuaian audiens dan tujuan | 18,75% |
+| Makna, struktur dan bukti | 25% |
+| Mendengarkan, dialog dan adaptasi melalui interaksi tertulis terdokumentasi | 25% |
+| Partisipasi dan tindak lanjut | 18,75% |
+| Akuntabilitas komunikasi | 12,5% |
+
+Skor bukti tertulis /4 = jumlah (bobot baru × skor kriteria). Nilai /100 = skor /4 × 100. Deskriptor skor 0–4 pada bagian 6 tetap digunakan sejauh teramati dalam dokumen, komentar/review, respons, revisi dan catatan uji yang teratribusi pada mahasiswa. Kriteria lisan yang dikecualikan tidak menjadi syarat kelengkapan dan tidak diberi skor nol.
+
+Kelima kriteria tertulis tetap memerlukan bukti yang cukup untuk menetapkan nilai. Jika salah satunya BT, skor bukti lengkap tetap BT; poin dari kriteria yang tersedia boleh dilaporkan sebagai subtotal dengan cakupan bobotnya. Tidak dilakukan normalisasi tambahan per mahasiswa untuk menghapus kriteria tertulis yang masih BT. Kompensasi antar-sub-CPMK dalam CPMK 4 tetap mengikuti bagian 7.2.
+
+Hasil diberi label **CPMK 4 — aspek tertulis pada proyek artefak tematik dan learning path**. Hasil ini tidak menyatakan kemampuan lisan/nonverbal telah terukur. Ketetapan khusus ini tidak mengubah rubrik UTS, paper/slide TAIDA yang sudah dinilai, atau bobot rubrik presentasi lisan pada bukti UAS lainnya.
 
 ## 7. Perhitungan ketercapaian dengan kompensasi
 
